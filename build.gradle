@@ -1,0 +1,20 @@
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}
+
+// Guard against Android Code Studio (ACS) injecting a missing logger-runtime.aar
+gradle.projectsEvaluated {
+    allprojects { proj ->
+        proj.configurations.configureEach { cfg ->
+            if (cfg.state.name() == 'UNRESOLVED') {
+                try {
+                    cfg.dependencies.removeIf { dep ->
+                        dep instanceof org.gradle.api.artifacts.FileCollectionDependency &&
+                            dep.files.files.any { f -> f.name == 'logger-runtime.aar' && !f.exists() }
+                    }
+                } catch (Throwable ignored) {
+                }
+            }
+        }
+    }
+}

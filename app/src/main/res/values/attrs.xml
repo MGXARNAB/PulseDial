@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="pulseSettingsBg" format="color|reference" />
+    <attr name="pulseSettingsCardBg" format="color|reference" />
+    <attr name="pulseSurfaceGlass" format="color|reference" />
+    <attr name="pulseSurfaceStroke" format="color|reference" />
+</resources>

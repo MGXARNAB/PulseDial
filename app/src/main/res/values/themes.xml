@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PulseDial.Dynamic" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="android:colorBackground">?attr/colorSurface</item>
+        <item name="pulseSettingsBg">?attr/colorSurfaceContainerLow</item>
+        <item name="pulseSettingsCardBg">?attr/colorSurfaceContainerLowest</item>
+        <item name="pulseSurfaceGlass">?attr/colorSurfaceContainerHigh</item>
+        <item name="pulseSurfaceStroke">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="Theme.PulseDial.Expressive" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="android:colorBackground">?attr/colorSurface</item>
+        <item name="pulseSettingsBg">?attr/colorSurfaceContainerLow</item>
+        <item name="pulseSettingsCardBg">?attr/colorSurfaceContainerLowest</item>
+        <item name="pulseSurfaceGlass">?attr/colorSurfaceContainerHigh</item>
+        <item name="pulseSurfaceStroke">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="Theme.PulseDial.CyberMint" parent="Theme.Material3Expressive.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/mint_light_bg</item>
+        <item name="android:colorBackground">@color/mint_light_bg</item>
+        <item name="colorSurface">@color/mint_light_bg</item>
+        <item name="colorSurfaceContainerLowest">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/mint_light_surface_low</item>
+        <item name="colorSurfaceContainer">@color/mint_light_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/mint_light_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/mint_light_surface_highest</item>
+        <item name="colorPrimary">@color/mint_light_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/mint_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/mint_light_on_primary_container</item>
+        <item name="colorSecondary">@color/mint_light_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/mint_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/mint_light_on_secondary_container</item>
+        <item name="colorOnBackground">@color/mint_light_on_surface</item>
+        <item name="colorOnSurface">@color/mint_light_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/mint_light_on_surface_variant</item>
+        <item name="colorOutline">@color/mint_light_outline</item>
+        <item name="colorOutlineVariant">@color/mint_light_outline_variant</item>
+        <item name="pulseSettingsBg">@color/mint_light_bg</item>
+        <item name="pulseSettingsCardBg">@color/white</item>
+        <item name="pulseSurfaceGlass">@color/mint_light_surface_high</item>
+        <item name="pulseSurfaceStroke">@color/mint_light_outline_variant</item>
+    </style>
+
+    <style name="Theme.PulseDial.SakuraSilk" parent="Theme.Material3Expressive.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/sakura_light_bg</item>
+        <item name="android:colorBackground">@color/sakura_light_bg</item>
+        <item name="colorSurface">@color/sakura_light_bg</item>
+        <item name="colorSurfaceContainerLowest">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/sakura_light_surface_low</item>
+        <item name="colorSurfaceContainer">@color/sakura_light_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/sakura_light_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/sakura_light_surface_highest</item>
+        <item name="colorPrimary">@color/sakura_light_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/sakura_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/sakura_light_on_primary_container</item>
+        <item name="colorSecondary">@color/sakura_light_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/sakura_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/sakura_light_on_secondary_container</item>
+        <item name="colorOnBackground">@color/sakura_light_on_surface</item>
+        <item name="colorOnSurface">@color/sakura_light_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/sakura_light_on_surface_variant</item>
+        <item name="colorOutline">@color/sakura_light_outline</item>
+        <item name="colorOutlineVariant">@color/sakura_light_outline_variant</item>
+        <item name="pulseSettingsBg">@color/sakura_light_bg</item>
+        <item name="pulseSettingsCardBg">@color/white</item>
+        <item name="pulseSurfaceGlass">@color/sakura_light_surface_high</item>
+        <item name="pulseSurfaceStroke">@color/sakura_light_outline_variant</item>
+    </style>
+
+    <style name="Theme.PulseDial.MidnightIndigo" parent="Theme.Material3Expressive.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/indigo_light_bg</item>
+        <item name="android:colorBackground">@color/indigo_light_bg</item>
+        <item name="colorSurface">@color/indigo_light_bg</item>
+        <item name="colorSurfaceContainerLowest">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/indigo_light_surface_low</item>
+        <item name="colorSurfaceContainer">@color/indigo_light_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/indigo_light_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/indigo_light_surface_highest</item>
+        <item name="colorPrimary">@color/indigo_light_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/indigo_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/indigo_light_on_primary_container</item>
+        <item name="colorSecondary">@color/indigo_light_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/indigo_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/indigo_light_on_secondary_container</item>
+        <item name="colorOnBackground">@color/indigo_light_on_surface</item>
+        <item name="colorOnSurface">@color/indigo_light_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/indigo_light_on_surface_variant</item>
+        <item name="colorOutline">@color/indigo_light_outline</item>
+        <item name="colorOutlineVariant">@color/indigo_light_outline_variant</item>
+        <item name="pulseSettingsBg">@color/indigo_light_bg</item>
+        <item name="pulseSettingsCardBg">@color/white</item>
+        <item name="pulseSurfaceGlass">@color/indigo_light_surface_high</item>
+        <item name="pulseSurfaceStroke">@color/indigo_light_outline_variant</item>
+    </style>
+
+    <style name="Theme.PulseDial.SolarAmber" parent="Theme.Material3Expressive.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/amber_light_bg</item>
+        <item name="android:colorBackground">@color/amber_light_bg</item>
+        <item name="colorSurface">@color/amber_light_bg</item>
+        <item name="colorSurfaceContainerLowest">@color/white</item>
+        <item name="colorSurfaceContainerLow">@color/amber_light_surface_low</item>
+        <item name="colorSurfaceContainer">@color/amber_light_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/amber_light_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amber_light_surface_highest</item>
+        <item name="colorPrimary">@color/amber_light_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/amber_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amber_light_on_primary_container</item>
+        <item name="colorSecondary">@color/amber_light_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/amber_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/amber_light_on_secondary_container</item>
+        <item name="colorOnBackground">@color/amber_light_on_surface</item>
+        <item name="colorOnSurface">@color/amber_light_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/amber_light_on_surface_variant</item>
+        <item name="colorOutline">@color/amber_light_outline</item>
+        <item name="colorOutlineVariant">@color/amber_light_outline_variant</item>
+        <item name="pulseSettingsBg">@color/amber_light_bg</item>
+        <item name="pulseSettingsCardBg">@color/white</item>
+        <item name="pulseSurfaceGlass">@color/amber_light_surface_high</item>
+        <item name="pulseSurfaceStroke">@color/amber_light_outline_variant</item>
+    </style>
+
+    <style name="Theme.PulseDial.Amoled" parent="Theme.Material3Expressive.Dark.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/amoled_bg</item>
+        <item name="android:colorBackground">@color/amoled_bg</item>
+        <item name="colorSurface">@color/amoled_bg</item>
+        <item name="colorSurfaceContainerLowest">@color/amoled_bg</item>
+        <item name="colorSurfaceContainerLow">@color/amoled_surface_low</item>
+        <item name="colorSurfaceContainer">@color/amoled_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/amoled_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amoled_surface_highest</item>
+        <item name="colorPrimary">@color/amoled_primary</item>
+        <item name="colorOnPrimary">@color/amoled_on_primary</item>
+        <item name="colorPrimaryContainer">@color/amoled_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amoled_on_primary_container</item>
+        <item name="colorSecondary">@color/amoled_secondary</item>
+        <item name="colorOnSecondary">@color/amoled_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/amoled_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <item name="colorTertiary">@color/amoled_tertiary</item>
+        <item name="colorOnBackground">@color/amoled_on_surface</item>
+        <item name="colorOnSurface">@color/amoled_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/amoled_on_surface_variant</item>
+        <item name="colorOutline">@color/amoled_outline</item>
+        <item name="colorOutlineVariant">#23202E</item>
+        <item name="pulseSettingsBg">@color/amoled_bg</item>
+        <item name="pulseSettingsCardBg">@color/amoled_surface</item>
+        <item name="pulseSurfaceGlass">@color/amoled_surface_high</item>
+        <item name="pulseSurfaceStroke">#26FFFFFF</item>
+    </style>
+
+    <style name="Theme.PulseDial.InCall" parent="Theme.Material3Expressive.DynamicColors.Dark.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/amoled_bg</item>
+        <item name="pulseSurfaceGlass">?attr/colorSurfaceContainerHigh</item>
+        <item name="pulseSurfaceStroke">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="Widget.PulseDial.DialKey" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">34dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">?attr/pulseSurfaceStroke</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.PulseDial.FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.PulseDial.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.PulseDial.BottomSheet</item>
+    </style>
+
+    <style name="Widget.PulseDial.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.PulseDial.SheetTop</item>
+        <item name="backgroundTint">?attr/colorSurfaceContainerLow</item>
+    </style>
+
+    <style name="ShapeAppearance.PulseDial.SheetTop" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">30dp</item>
+        <item name="cornerSizeTopRight">30dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

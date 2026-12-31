@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tag_corner_spring" type="id" />
+    <item name="tag_scale_x_spring" type="id" />
+    <item name="tag_scale_y_spring" type="id" />
+    <item name="tag_trans_x_spring" type="id" />
+    <item name="tag_trans_y_spring" type="id" />
+</resources>

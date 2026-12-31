@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/editorRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp">
+
+        <ImageButton
+            android:id="@+id/btnEditorBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle_tonal"
+            android:contentDescription="Back"
+            android:padding="10dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="Calling Card"
+                android:textColor="?attr/colorOnBackground"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEditorTarget"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Default"
+                android:textColor="?attr/colorPrimary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEditorSave"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Save"
+            app:cornerRadius="20dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingHorizontal="18dp"
+        android:paddingBottom="28dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="390dp"
+                app:cardBackgroundColor="@color/amoled_bg"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="0dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <com.mgxarnab.pulsedial.ui.ExpressiveBackdropView
+                        android:id="@+id/editorBackdropView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <com.mgxarnab.pulsedial.ui.PhotoCropView
+                        android:id="@+id/photoCropView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:visibility="gone" />
+
+                    <androidx.media3.ui.PlayerView
+                        android:id="@+id/editorPlayerView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:alpha="0"
+                        android:visibility="visible"
+                        app:resize_mode="zoom"
+                        app:shutter_background_color="@android:color/transparent"
+                        app:surface_type="texture_view"
+                        app:use_controller="false" />
+
+                    <View
+                        android:id="@+id/editorFilterOverlay"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/transparent" />
+
+                    <View
+                        android:id="@+id/editorScrimTop"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_gravity="top"
+                        android:background="@drawable/bg_card_scrim_top" />
+
+                    <View
+                        android:id="@+id/editorScrimBottom"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        android:layout_gravity="bottom"
+                        android:background="@drawable/bg_card_scrim_bottom" />
+
+                    <TextView
+                        android:id="@+id/tvEditorPreviewName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="top|center_horizontal"
+                        android:layout_marginTop="34dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:gravity="center"
+                        android:paddingHorizontal="16dp"
+                        android:shadowColor="#B0000000"
+                        android:shadowDy="3"
+                        android:shadowRadius="10"
+                        android:text="Arnab"
+                        android:textColor="@color/white"
+                        android:textSize="38sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvCropHint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="14dp"
+                        android:background="@drawable/bg_glass_pill"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="5dp"
+                        android:text="Pinch to zoom · Drag to crop"
+                        android:textColor="@color/white"
+                        android:textSize="12sp"
+                        android:visibility="gone" />
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPickPhoto"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:text="Photo"
+                    app:cornerRadius="24dp"
+                    app:icon="@drawable/ic_image" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPickVideo"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:text="Video"
+                    app:cornerRadius="24dp"
+                    app:icon="@drawable/ic_video" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEditorPreviewCall"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:text="Test"
+                    app:cornerRadius="24dp" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/videoTrimCard"
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="?attr/pulseSurfaceGlass"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="?attr/pulseSurfaceStroke"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvTrimRangeLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Trim: 0.0s – 10.0s (muted)"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.slider.RangeSlider
+                        android:id="@+id/videoTrimSlider"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:valueFrom="0"
+                        android:valueTo="10000" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="?attr/pulseSurfaceGlass"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="?attr/pulseSurfaceStroke"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Card Layout"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chipGroupLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        app:selectionRequired="true"
+                        app:singleSelection="true">
+
+                        <com.google.android.material.chip.Chip android:id="@+id/chipLayoutTop" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Top Poster" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chipLayoutCenter" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Center Glass" />
+                        <com.google.android.material.chip.Chip android:id="@+id/chipLayoutBottom" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Editorial" />
+                    </com.google.android.material.chip.ChipGroup>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Typography"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:scrollbars="none">
+
+                        <com.google.android.material.chip.ChipGroup
+                            android:id="@+id/chipGroupFont"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:selectionRequired="true"
+                            app:singleLine="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFontBold" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Bold" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFontEditorial" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Serif" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFontMono" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mono" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFontCondensed" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Condensed" />
+                        </com.google.android.material.chip.ChipGroup>
+                    </HorizontalScrollView>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Color Filter"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:scrollbars="none">
+
+                        <com.google.android.material.chip.ChipGroup
+                            android:id="@+id/chipGroupFilter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:selectionRequired="true"
+                            app:singleLine="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFilterNatural" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Natural" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFilterNoir" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Noir B&amp;W" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFilterWarm" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Warm Cine" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFilterCool" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cool Mist" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFilterVivid" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vivid" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipFilterDim" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Soft Dim" />
+                        </com.google.android.material.chip.ChipGroup>
+                    </HorizontalScrollView>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Name Animation"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:scrollbars="none">
+
+                        <com.google.android.material.chip.ChipGroup
+                            android:id="@+id/chipGroupNameAnim"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:selectionRequired="true"
+                            app:singleLine="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.chip.Chip android:id="@+id/chipAnimNone" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Static" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipAnimGlow" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Breathing Glow" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipAnimFloat" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kinetic Float" />
+                            <com.google.android.material.chip.Chip android:id="@+id/chipAnimPulse" style="@style/Widget.PulseDial.FilterChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shimmer Pulse" />
+                        </com.google.android.material.chip.ChipGroup>
+                    </HorizontalScrollView>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnContactThemePick"
+                            style="@style/Widget.Material3.Button.TonalButton"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
+                            android:text="Theme: Auto"
+                            android:textSize="12sp"
+                            app:cornerRadius="21dp" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnContactVibPick"
+                            style="@style/Widget.Material3.Button.TonalButton"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_weight="1"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
+                            android:text="Vibe: Default"
+                            android:textSize="12sp"
+                            app:cornerRadius="21dp" />
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnContactRingtonePick"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="42dp"
+                        android:layout_marginTop="8dp"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:text="Set Per-Contact Ringtone"
+                        android:textSize="12sp"
+                        android:visibility="gone"
+                        app:cornerRadius="21dp"
+                        app:icon="@drawable/ic_ringtone" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnContactAutoSpeaker"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="42dp"
+                        android:layout_marginTop="8dp"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:text="Auto-Speaker on Answer: Off"
+                        android:textSize="12sp"
+                        app:cornerRadius="21dp"
+                        app:icon="@drawable/ic_speaker" />
+
+                    <TextView
+                        android:id="@+id/tvScrimLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:text="Contrast Dimming: 55%"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/sliderScrim"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:value="0.55"
+                        android:valueFrom="0.2"
+                        android:valueTo="0.95" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnResetCardMedia"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Remove photo / video" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

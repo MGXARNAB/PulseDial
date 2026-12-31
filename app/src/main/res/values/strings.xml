@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseDial</string>
+    <string name="tab_keypad">Keypad</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_suite">Tools</string>
+
+    <string name="banner_default_text">Set PulseDial as default phone</string>
+    <string name="btn_set">Set</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_missed">Missed</string>
+    <string name="filter_incoming">Incoming</string>
+    <string name="filter_outgoing">Outgoing</string>
+    <string name="filter_unknown">Unknown</string>
+    <string name="filter_tagged">Tagged</string>
+
+    <string name="search_contacts_hint">Search contacts</string>
+    <string name="empty_recents_title">No recent calls</string>
+    <string name="empty_recents_desc">Allow Call Log access to see call history.</string>
+    <string name="empty_contacts_title">No contacts</string>
+    <string name="empty_contacts_desc">Allow Contacts access for T9 search and favourites.</string>
+    <string name="btn_allow">Allow access</string>
+
+    <string name="action_call">Call</string>
+    <string name="action_end_call">End</string>
+    <string name="action_answer">Answer</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_message">Reply</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_keypad">Keypad</string>
+    <string name="action_audio">Audio</string>
+    <string name="action_hold">Hold</string>
+    <string name="action_add_call">Add</string>
+    <string name="action_swap">Swap</string>
+    <string name="action_merge">Merge</string>
+    <string name="action_notes">Note</string>
+    <string name="action_record">Record</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="about_version">v1.0.0 · Release Build</string>
+    <string name="about_dev_name">Arnab</string>
+    <string name="about_dev_role">Developer of PulseDial · @mgxarnab</string>
+    <string name="about_instagram">@aosp_arnab</string>
+    <string name="about_github">MGXARNAB</string>
+    <string name="about_oss_title">Open Source Credits</string>
+    <string name="about_oss_note">Some base architecture and features were forked from these open-source projects:</string>
+</resources>

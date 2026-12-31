@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PulseDial.Dynamic" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="android:colorBackground">?attr/colorSurface</item>
+        <item name="pulseSettingsBg">?attr/colorSurface</item>
+        <item name="pulseSettingsCardBg">?attr/colorSurfaceContainer</item>
+        <item name="pulseSurfaceGlass">?attr/colorSurfaceContainerHigh</item>
+        <item name="pulseSurfaceStroke">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="Theme.PulseDial.Expressive" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="android:colorBackground">?attr/colorSurface</item>
+        <item name="pulseSettingsBg">?attr/colorSurface</item>
+        <item name="pulseSettingsCardBg">?attr/colorSurfaceContainer</item>
+        <item name="pulseSurfaceGlass">?attr/colorSurfaceContainerHigh</item>
+        <item name="pulseSurfaceStroke">?attr/colorOutlineVariant</item>
+    </style>
+
+    <style name="Theme.PulseDial.CyberMint" parent="Theme.PulseDial.Amoled">
+        <item name="android:windowBackground">@color/mint_dark_bg</item>
+        <item name="android:colorBackground">@color/mint_dark_bg</item>
+        <item name="colorSurface">@color/mint_dark_bg</item>
+        <item name="colorSurfaceContainerLow">@color/mint_dark_surface_low</item>
+        <item name="colorSurfaceContainer">@color/mint_dark_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/mint_dark_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/mint_dark_surface_highest</item>
+        <item name="colorPrimary">@color/mint_dark_primary</item>
+        <item name="colorOnPrimary">@color/mint_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/mint_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/mint_dark_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/mint_dark_secondary_container</item>
+        <item name="pulseSettingsBg">@color/mint_dark_bg</item>
+        <item name="pulseSettingsCardBg">@color/mint_dark_surface</item>
+        <item name="pulseSurfaceGlass">@color/mint_dark_surface_high</item>
+        <item name="pulseSurfaceStroke">#334EE2BA</item>
+    </style>
+
+    <style name="Theme.PulseDial.SakuraSilk" parent="Theme.PulseDial.Amoled">
+        <item name="android:windowBackground">@color/sakura_dark_bg</item>
+        <item name="android:colorBackground">@color/sakura_dark_bg</item>
+        <item name="colorSurface">@color/sakura_dark_bg</item>
+        <item name="colorSurfaceContainerLow">@color/sakura_dark_surface_low</item>
+        <item name="colorSurfaceContainer">@color/sakura_dark_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/sakura_dark_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/sakura_dark_surface_highest</item>
+        <item name="colorPrimary">@color/sakura_dark_primary</item>
+        <item name="colorOnPrimary">@color/sakura_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/sakura_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/sakura_dark_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/sakura_dark_secondary_container</item>
+        <item name="pulseSettingsBg">@color/sakura_dark_bg</item>
+        <item name="pulseSettingsCardBg">@color/sakura_dark_surface</item>
+        <item name="pulseSurfaceGlass">@color/sakura_dark_surface_high</item>
+        <item name="pulseSurfaceStroke">#33FFB1C8</item>
+    </style>
+
+    <style name="Theme.PulseDial.MidnightIndigo" parent="Theme.PulseDial.Amoled">
+        <item name="android:windowBackground">@color/indigo_dark_bg</item>
+        <item name="android:colorBackground">@color/indigo_dark_bg</item>
+        <item name="colorSurface">@color/indigo_dark_bg</item>
+        <item name="colorSurfaceContainerLow">@color/indigo_dark_surface_low</item>
+        <item name="colorSurfaceContainer">@color/indigo_dark_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/indigo_dark_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/indigo_dark_surface_highest</item>
+        <item name="colorPrimary">@color/indigo_dark_primary</item>
+        <item name="colorOnPrimary">@color/indigo_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/indigo_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/indigo_dark_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/indigo_dark_secondary_container</item>
+        <item name="pulseSettingsBg">@color/indigo_dark_bg</item>
+        <item name="pulseSettingsCardBg">@color/indigo_dark_surface</item>
+        <item name="pulseSurfaceGlass">@color/indigo_dark_surface_high</item>
+        <item name="pulseSurfaceStroke">#3393C5FD</item>
+    </style>
+
+    <style name="Theme.PulseDial.SolarAmber" parent="Theme.PulseDial.Amoled">
+        <item name="android:windowBackground">@color/amber_dark_bg</item>
+        <item name="android:colorBackground">@color/amber_dark_bg</item>
+        <item name="colorSurface">@color/amber_dark_bg</item>
+        <item name="colorSurfaceContainerLow">@color/amber_dark_surface_low</item>
+        <item name="colorSurfaceContainer">@color/amber_dark_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/amber_dark_surface_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amber_dark_surface_highest</item>
+        <item name="colorPrimary">@color/amber_dark_primary</item>
+        <item name="colorOnPrimary">@color/amber_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/amber_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amber_dark_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/amber_dark_secondary_container</item>
+        <item name="pulseSettingsBg">@color/amber_dark_bg</item>
+        <item name="pulseSettingsCardBg">@color/amber_dark_surface</item>
+        <item name="pulseSurfaceGlass">@color/amber_dark_surface_high</item>
+        <item name="pulseSurfaceStroke">#33FCD34D</item>
+    </style>
+</resources>

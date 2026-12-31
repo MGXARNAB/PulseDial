@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pulse_missed_red">#FF6B81</color>
+    <color name="pulse_incoming_teal">#5EEAD4</color>
+    <color name="pulse_outgoing_violet">#C4B5FD</color>
+</resources>
